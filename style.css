@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+}
+
+/* Organização principal da página */
+.container {
+    display: flex;
+    width: 870px;
+    margin: 40px auto;
+    align-items: flex-start;
+}
+
+/* Área do formulário */
+.formulario {
+    background-color: white;
+    width: 50%;
+    padding: 40px;
+}
+
+/* Títulos */
+h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.formulario p {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* Campos do formulário */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    margin-bottom: 7px;
+    font-size: 11px;
+    color: #555;
+}
+
+.campo input,
+.campo select {
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 11px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #2539a5;
+}
+
+/* Mensagens de erro */
+.erro {
+    color: red;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+/* Termos e condições */
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 25px 0;
+    font-size: 10px;
+    color: #555;
+}
+
+.termos input {
+    margin-top: 2px;
+}
+
+.termos a {
+    color: #e94220;
+    text-decoration: none;
+}
+
+/* Botões */
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button {
+    padding: 9px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.cancelar {
+    background-color: white;
+    border: 1px solid #f04b2b;
+    color: #f04b2b;
+}
+
+.inscrever {
+    background-color: #f04420;
+    color: white;
+    border: none;
+}
+
+/* Área da ilustração */
+.ilustracao {
+    background-color: #2539a5;
+    width: 50%;
+    min-height: 475px;
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 700px) {
+    .container {
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .formulario {
+        width: 100%;
+    }
+
+    .ilustracao {
+        width: 100%;
+        min-height: 250px;
+    }
+}
