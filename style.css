@@ -9,22 +9,19 @@ body {
     background-color: #1e1e1e;
 }
 
-/* Organização principal da página */
 .container {
     display: flex;
     width: 870px;
     margin: 40px auto;
-    align-items: flex-start;
+    align-items: stretch;
 }
 
-/* Área do formulário */
 .formulario {
     background-color: white;
     width: 50%;
     padding: 40px;
 }
 
-/* Títulos */
 h1 {
     font-size: 20px;
     margin-bottom: 10px;
@@ -42,7 +39,6 @@ h2 {
     margin-bottom: 20px;
 }
 
-/* Campos do formulário */
 .campo {
     display: flex;
     flex-direction: column;
@@ -69,14 +65,12 @@ h2 {
     border-color: #2539a5;
 }
 
-/* Mensagens de erro */
 .erro {
     color: red;
     font-size: 10px;
     margin-top: 5px;
 }
 
-/* Termos e condições */
 .termos {
     display: flex;
     align-items: flex-start;
@@ -95,7 +89,6 @@ h2 {
     text-decoration: none;
 }
 
-/* Botões */
 .botoes {
     display: flex;
     justify-content: flex-end;
@@ -121,14 +114,21 @@ button {
     border: none;
 }
 
-/* Área da ilustração */
 .ilustracao {
     background-color: #2539a5;
     width: 50%;
     min-height: 475px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-/* Adaptação para telas menores */
+.ilustracao img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 @media (max-width: 700px) {
     .container {
         width: 95%;
