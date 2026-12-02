@@ -5,142 +5,213 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
     background-color: #1e1e1e;
+    color: #292524;
 }
 
 .container {
     display: flex;
-    width: 870px;
+    max-width: 960px;
+    width: 100%;
     margin: 40px auto;
     align-items: stretch;
+    background-color: #FFFFFF;
 }
 
 .formulario {
-    background-color: white;
+    background-color: #FFFFFF;
     width: 50%;
     padding: 40px;
 }
 
 h1 {
-    font-size: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
     margin-bottom: 10px;
-    color: #222;
+    color: #292524;
 }
 
 .formulario p {
-    color: #666;
-    font-size: 12px;
-    margin-bottom: 30px;
+    color: #57534E;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 28px;
 }
 
 h2 {
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #292524;
     margin-bottom: 20px;
 }
 
 .campo {
     display: flex;
     flex-direction: column;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
 }
 
 .campo label {
-    margin-bottom: 7px;
-    font-size: 11px;
-    color: #555;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #57534E;
+}
+
+.select-wrapper {
+    width: 100%;
 }
 
 .campo input,
 .campo select {
-    padding: 9px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 11px;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #D6D3D1;
+    border-radius: 6px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 12px;
+    color: #292524;
+    background-color: #FFFFFF;
     outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo input::placeholder {
+    color: #8F8881;
 }
 
 .campo input:focus,
 .campo select:focus {
-    border-color: #2539a5;
+    border-color: #F3541C;
+}
+
+/* Estado de erro que a dupla pode ativar via JS */
+.campo input.input-erro,
+.campo select.input-erro {
+    border-color: #DC2626;
 }
 
 .erro {
-    color: red;
-    font-size: 10px;
-    margin-top: 5px;
+    display: block;
+    color: #DC2626;
+    font-size: 11px;
+    font-weight: 400;
+    margin-top: 4px;
+    min-height: 14px;
 }
 
 .termos {
     display: flex;
     align-items: flex-start;
     gap: 8px;
-    margin: 25px 0;
-    font-size: 10px;
-    color: #555;
+    margin: 22px 0 26px;
+    font-size: 11px;
+    line-height: 1.45;
+    color: #57534E;
 }
 
 .termos input {
-    margin-top: 2px;
+    margin-top: 3px;
+    accent-color: #F3541C;
+    cursor: pointer;
 }
 
 .termos a {
-    color: #e94220;
+    color: #E43A12;
+    font-weight: 500;
     text-decoration: none;
+}
+
+.termos a:hover {
+    text-decoration: underline;
 }
 
 .botoes {
     display: flex;
     justify-content: flex-end;
-    gap: 10px;
+    gap: 12px;
 }
 
 button {
-    padding: 9px 15px;
-    border-radius: 4px;
+    padding: 10px 18px;
+    border-radius: 6px;
     cursor: pointer;
-    font-size: 11px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.92;
 }
 
 .cancelar {
-    background-color: white;
-    border: 1px solid #f04b2b;
-    color: #f04b2b;
+    background-color: #FFFFFF;
+    border: 1px solid #F3541C;
+    color: #E43A12;
+}
+
+.cancelar:hover {
+    background-color: #FEE7D6;
 }
 
 .inscrever {
-    background-color: #f04420;
-    color: white;
+    background-color: #F3541C;
+    color: #FFFFFF;
     border: none;
 }
 
+.inscrever:hover {
+    background-color: #E43A12;
+}
+
 .ilustracao {
-    background-color: #2539a5;
+    background-color: #2135A6;
     width: 50%;
-    min-height: 475px;
+    padding: 32px;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 }
 
-.ilustracao img {
-    width: 100%;
-    height: 100%;
+.img-principal {
+    max-width: 100%;
+    max-height: 360px;
     object-fit: contain;
+    margin: auto 0;
 }
 
-@media (max-width: 700px) {
+.img-logos {
+    max-width: 240px;
+    height: auto;
+    object-fit: contain;
+    align-self: flex-end;
+}
+
+@media (max-width: 768px) {
     .container {
-        width: 95%;
+        width: 94%;
+        margin: 20px auto;
         flex-direction: column;
     }
 
     .formulario {
         width: 100%;
+        padding: 24px;
     }
 
     .ilustracao {
         width: 100%;
-        min-height: 250px;
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .img-logos {
+        align-self: center;
     }
 }
