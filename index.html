@@ -31,47 +31,56 @@
 
                 <div class="campo">
                     <label for="nome">Nome completo</label>
-                    <input type="text" id="nome" name="nome" placeholder="Maria Silva">
+                    <input type="text" id="nome" name="nome" placeholder="Maria Silva" autocomplete="name" required>
+                    <small class="erro" id="erro-nome"></small>
                 </div>
 
                 <div class="campo">
                     <label for="nascimento">Data de nascimento</label>
-                    <input type="text" id="nascimento" name="nascimento" placeholder="06/05/2000" maxlength="10">
+                    <input type="text" id="nascimento" name="nascimento" placeholder="DD/MM/AAAA" maxlength="10" inputmode="numeric" autocomplete="bday" required>
                     <small class="erro" id="erro-nascimento"></small>
                 </div>
 
                 <div class="campo">
                     <label for="cpf">CPF</label>
-                    <input type="text" id="cpf" name="cpf" placeholder="123.456.789-00" maxlength="14">
+                    <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" inputmode="numeric" autocomplete="off" required>
                     <small class="erro" id="erro-cpf"></small>
                 </div>
 
                 <div class="campo">
                     <label for="sexo">Sexo</label>
                     <div class="select-wrapper">
-                        <select id="sexo" name="sexo">
-    <option value="">Selecione</option>
-    <option value="feminino">Feminino</option>
-    <option value="masculino">Masculino</option>
-    <option value="outro">Outro</option>
-</select>
+                        <select id="sexo" name="sexo" required>
+                            <option value="">Selecione</option>
+                            <option value="feminino">Feminino</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="outro">Outro</option>
+                        </select>
                     </div>
+                    <small class="erro" id="erro-sexo"></small>
                 </div>
 
                 <div class="campo">
                     <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email" placeholder="daianesilva@gmail.com">
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
                     <small class="erro" id="erro-email"></small>
                 </div>
 
                 <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" required>
+                    <small class="ajuda">Use pelo menos 8 caracteres, com letra e número.</small>
+                    <small class="erro" id="erro-senha"></small>
+                </div>
+
+                <div class="campo">
                     <label for="telefone">Telefone</label>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(98) 98888-8888" maxlength="15">
+                    <input type="tel" id="telefone" name="telefone" placeholder="(98) 98888-8888" maxlength="15" inputmode="numeric" autocomplete="tel" required>
                     <small class="erro" id="erro-telefone"></small>
                 </div>
 
                 <div class="termos">
-                    <input type="checkbox" id="termos" name="termos">
+                    <input type="checkbox" id="termos" name="termos" required>
                     <label for="termos">
                         Declaro que li e concordo com os
                         <a href="#">Termos e Condições</a>
@@ -79,19 +88,22 @@
                         <a href="#">Política de Privacidade</a>.
                     </label>
                 </div>
+                <small class="erro erro-termos" id="erro-termos"></small>
 
                 <div class="botoes">
                     <button type="button" class="cancelar">Cancelar</button>
                     <button type="submit" class="inscrever">Fazer inscrição</button>
                 </div>
 
+                <p class="retorno-formulario" id="retorno-formulario" role="status" aria-live="polite"></p>
+
             </form>
 
         </section>
 
         <section class="ilustracao">
-            <!-- <img src="assets/ilustracao-trilhas.png" alt="Ilustração de estudante com notebook" class="img-principal"> -->
-            <!-- <img src="assets/logos-trilhas.png" alt="Logos Programa Trilhas e Inova Maranhão" class="img-logos"> -->
+            <img src="img/Ilustration.svg" alt="Ilustração de estudante com notebook" class="img-principal">
+            <img src="img/logo-trilhas-inova.svg" alt="Logos Programa Trilhas e Inova Maranhão" class="img-logos">
         </section>
 
     </main>
