@@ -128,9 +128,17 @@ function validateField(field) {
             }
             break;
         case 'email':
-            if (!field.value.trim() || field.validity.typeMismatch
-                || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(field.value.trim())) {
-                message = 'Insira um e-mail válido.';
+            {
+                const email = field.value.trim();
+                const domain = email.split('@')[1] || '';
+                const domainParts = domain.split('.');
+                const hasNumericOnlyPart = domainParts.some((part) => /^\d+$/.test(part));
+
+                if (!email || field.validity.typeMismatch
+                    || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)
+                    || hasNumericOnlyPart) {
+                    message = 'Insira um e-mail válido.';
+                }
             }
             break;
         case 'senha':
