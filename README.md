@@ -31,4 +31,8 @@ Durante o desenvolvimento, foram praticados conceitos de estruturação HTML, es
 
 ## 👥 Desenvolvimento
 
-Projeto desenvolvido em dupla como parte das atividades do Programa Trilhas, com colaboração no desenvolvimento, organização dos arquivos e implementação das funcionalidades.
+Projeto desenvolvido em dupla como parte das atividades do Programa Trilhas.
+
+**Desenvolvedoras:**
+- [Lara Vitória](https://github.com/Laravinh)
+- [Ana](https://github.com/Ana2221)
